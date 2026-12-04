@@ -5,7 +5,7 @@ transistors connected in parallel.
 
 ## Circuit
 
-![OR Gate](./circuit.webp)
+![OR Gate](./images/circuit.webp)
 
 ## Components
 
