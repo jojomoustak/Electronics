@@ -26,7 +26,7 @@ and experiments.
 
 ### AND Gate
 
-![AND Gate](./logic-gates/and/images/circuit.png)
+![AND Gate](./logic-gates/and/images/circuit.webp)
 
 
 ## Development Tools
