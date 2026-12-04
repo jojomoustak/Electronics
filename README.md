@@ -22,6 +22,13 @@ and experiments.
 
 [Explore Projects](./projects)
 
+## Circuit Previews
+
+### AND Gate
+
+![AND Gate](./logic-gates/and/images/circuit.png)
+
+
 ## Development Tools
 
 - CRUMB Circuit Simulator
