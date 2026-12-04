@@ -5,7 +5,7 @@ transistors connected in series.
 
 ## Circuit
 
-![AND Gate](./circuit.webp)
+![AND Gate](./images/circuit.webp)
 
 ## Components
 
